@@ -4,6 +4,8 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 
 ---
 
+### 1. Titulo provisional y High concept
+
 #### Nombre provisional 
 
 - Survhor
@@ -11,6 +13,10 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 #### High Concept
 
 - Un survival horror clasico y experimental con dynamic fixed camera (camara fija dinamica) y dolly camera (camara sobre rieles) donde un investigador que intenta buscar a su amigo se adentra a la ciudad que esconde el inicio del suceso mas devastador para la humanidad, donde incluso sin quererlo descubrira mas de lo que un hombre deberia saber.
+
+---
+
+### 2. Genero y tono
 
 #### Genero principal
 
@@ -24,6 +30,10 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - Enemigos dificiles
 - 
 
+---
+
+### 3. Publico objetivo
+
 #### Edad aproximada y perfil
 
 - 18 - 35 años
@@ -35,17 +45,39 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - PC Master Race
 - 
 
-#### Propuestas de valor unico
+---
+
+### 4. Propuestas de valor unico
 
 - Enfasis en exploracion, backtracking y puzzles ambientales
 - Historia contada a travez del entorno
 - Atmosfera construida en base al diseño del nivel y los enemigos
 
-#### Core Gameplay Loop
+---
+
+### 5. Core Gameplay Loop
 
 - 
 
-#### Pilares de diseño
+---
+
+### 6. Ambientacion y premisa
+
+#### Lugar principal
+
+- Cuidad
+
+#### Epoca
+
+- si
+
+#### Premisa de la historia
+
+- muerte
+
+---
+
+### 7. Pilares de diseño
 
 - Tension a travez de la escasez y la limitacion de inventario
 - El entorno cuenta la historia
@@ -53,13 +85,19 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - Guiarse por las mecanicas del genero clasico pero dejando abierta la ventana a la innovacion y la experimentacion
 - 
 
-#### Caracteristicas clave
+---
+
+### 8. Caracteristicas clave
 
 - Inventario limitado
 - Combate peligroso
 - Puzzles de entorno y objetos
 - Documentos y objetos que amplian el lore
 - Diseño de niveles con sortcuts y backtracking
+
+---
+
+### 9. Estilo visual y sonoro
 
 #### Referencias visuales
 
@@ -72,6 +110,10 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 #### Enfoque sonoro
 
 - 
+
+---
+
+### 10. Alcanse y referencias
 
 #### Tamaño aproximado del juego
 
