@@ -70,7 +70,7 @@ Content/
     ├── Levels/
     └── Blueprints/
         ├── Characters/
-        └── Gamemodes/
+        ├── Gamemodes/
         └── Inputs/
             ├── MappingContext/
             └── Actions/
