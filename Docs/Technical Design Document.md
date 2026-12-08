@@ -61,9 +61,33 @@ Arquitectura el motor, herramientas, requisitos tecnicos, pipeline de assets, pl
 ### 3. Arquitecture general del proyecto
 
 #### Estructuras de carpetas del proyecto
+<!-- ├──  └──  │ -->
 
-- Survhor
-  - Component
+```
+Content/
+└── Survhor/
+    ├── Art/
+    ├── Levels/
+    └── Blueprints/
+        ├── Characters/
+        └── Gamemodes/
+        └── Inputs/
+            ├── MappingContext/
+            └── Actions/
+
+Source/
+└── Survhor/
+    ├── Public/
+    │   ├── Characters/
+    │   ├── Sistems/
+    │   ├── Components/
+    │   └── IA/
+    └── Private/
+        ├── Characters/
+        ├── Sistems/
+        ├── Components/
+        └── IA/
+```
 
 #### Organizacion del codigo
 
