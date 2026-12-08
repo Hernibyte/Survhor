@@ -61,7 +61,7 @@ Arquitectura el motor, herramientas, requisitos tecnicos, pipeline de assets, pl
 ### 3. Arquitecture general del proyecto
 
 #### Estructuras de carpetas del proyecto
-<!-- ├──  └──  │ -->
+<!-- ├──  └──  │ --> 
 
 ```
 Content/
@@ -89,7 +89,8 @@ Source/
         └── IA/
 ```
 
-#### Organizacion del codigo
+#### Organizacion del codigo 
+<!-- namespaces, modulos, patrones principales: ECS, MVC, Singleton controledos, etc. -->
 
 - Namespaces
   - ?
@@ -98,11 +99,13 @@ Source/
 - Patrones principales
   - ?
 
-#### Diagrama de los sistemas
+#### Diagrama de los sistemas 
+<!-- Diagramas de alto nivel de los sistemas principales y como se comunican  -->
 
 - 
 
 #### Gestion de escenas / Streaming de niveles
+<!--  -->
 
 - 
 
@@ -111,12 +114,14 @@ Source/
 ### 4. Sistemas tecnicos principales
 
 #### Camara
+<!-- tipo de camara, transiciones, colisiones de camara, prioridad de tomas -->
 
 - Dynamic fixed camera (Camara fija dinamica)
 - Dolly camera (Camara sobre rieles)
 - 
 
 #### Control del jugador
+<!-- Tank controls o control moderno, aceleracion, gravedad, deteccion de interactividad -->
 
 - Control tipo tanque
 - Control moderno como alternativa
@@ -124,6 +129,7 @@ Source/
 - Movimiento con inercia?
 
 #### Inventario
+<!-- Capacidad limitada, tipos de objetos, stack, combinacion de items, UI tecnica -->
 
 - Capacidad limitada
 - Tipos: Objetos claves, curativos, armas, de guardado, ...
@@ -131,15 +137,20 @@ Source/
 - 
 
 #### Sistema de guardado
+<!-- Puntos de guardado, formato de save, que se guarda exactamente, proteccion contra corrupcion -->
 
 - Puntos especificos de guardado
 - Formato de guardado?
 - Proteccion contra corrupcion?
 - Datos a guardar:
   - Configuracion grafica
-  - ...
+  - Inventario
+  - Enemigos muertos
+  - Vida del jugador
+  - Vida de los enemigos
 
 #### IA de enemigos
+<!-- Estados (idle, patrol, chase, search, attack), percepcion (vision, oido), pathfinding -->
 
 - Estados
   - Idle
@@ -148,30 +159,37 @@ Source/
 - Pathfinding
 
 #### Sistema de interaccion
+<!-- Raycast / triggers, prompts, uso de objetos en el mundo -->
 
 - 
 
 #### Gestion de recursos / items del mundo
+<!-- Spawning, persistencia de objetos recogidos, estado de puertas/interruptores -->
 
 - 
 
 #### Audio
+<!-- Gestor de audio 2D/3D, priooridades, mixers, sistema de tension (msucia dinamica simple) -->
 
 - 
 
 #### UI/ HUD
+<!-- Inventario, mensajes, pantallas de estado, menus (incluyendo menu de pausa y de guardado) -->
 
 -
 
 #### Sistema de documentos / Notas
+<!-- Lectura, almacenamiento y visualizacion de textores del lore -->
 
 -
 
 #### Iluminacion y atmosfera
+<!-- Luces dinamicas vs estaticas, niebla, post-procesado, optimizaciones -->
 
 -
 
 #### Carga y streaming
+<!-- Como se cargan las zonas, pre-carga, gestion de memoria -->
 
 -
 
@@ -180,10 +198,12 @@ Source/
 ### 5. Pipeline de assets
 
 #### Formatos aceptados
+<!-- modelos, texturas, audio, animaciones -->
 
 - 
 
 #### Converciones de nombres
+<!--  -->
 
 -
 
@@ -192,6 +212,7 @@ Source/
 -
 
 #### Proceso de optimizacion
+<!-- LODs, atlases, compresion -->
 
 -
 
@@ -204,6 +225,7 @@ Source/
 ### 6. Herramientas internas y editores
 
 #### Herramientas custom que se van a necesitar
+<!-- editor de camaras fiajes, colocador de items, editor de puntos de guardado, visualizador de IA -->
 
 -
 
@@ -216,6 +238,7 @@ Source/
 ### 7. Rendimiento y optimizacion
 
 #### Presupuestos de rendimiento
+<!-- draw calls, memoria, CPU, GPU -->
 
 - 
 
@@ -224,6 +247,7 @@ Source/
 - 
 
 #### Perfilado
+<!-- Que herramientas se usaran -->
 
 - 
 
@@ -244,6 +268,7 @@ Source/
 - 
 
 #### Sistema de configuracion del jugador
+<!-- opciones graficas, controles, etc. -->
 
 - 
 
@@ -264,6 +289,7 @@ Source/
 - 
 
 #### Gestion de bugs criticos
+<!-- crashes, perdida de progreso, softlocks -->
 
 - 
 
@@ -272,10 +298,12 @@ Source/
 ### 10. Riesgos tecnicos y dependecias
 
 #### Lista de riesgos tecnicos
+<!-- ej. el sistema de camara fija puede generar problemas de jugabilidad -->
 
 - 
 
 #### Dependencias externas
+<!-- plugins, middleware, librerias -->
 
 - 
 
