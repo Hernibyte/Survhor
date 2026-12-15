@@ -151,7 +151,7 @@ Source/
 
 #### IA de enemigos
 <!-- Estados (idle, patrol, chase, search, attack), percepcion (vision, oido), pathfinding -->
-
+ <!-- no se si hace falta que haya audicion, hay que evaluar si es realmente necesario -->
 - Estados
   - Idle
 - Percepcion
