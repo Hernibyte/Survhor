@@ -124,6 +124,8 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 
 - Resident Evil
 - Silent Hill
+- Dino Crisis
+- Drakenguard/Nier
 - 
 
 #### Notas sobre el alcance del juego

@@ -16,7 +16,8 @@ El jugador no puede pegar a melee sin algun arma equipada.
 
 Podria estar interesante agregar el tipico pisoton para rematar? No estoy tan seguro de darle esa capacidad al jugador igualmente. Depende, en el signalis puedes patearlos en el piso para rematar, pero los enemigos siempre reviven despues de un tiempo (explorar si queremos enemigos que revivan y se necesite una mecanica para matarlos para siempre) -Hernan: Tengamos en cuenta que si pensamos en un diseño de nivel mas lineal no tiene sentido que los enemigos revivan porque nunca vas a volver a pasar por ahi como para que sea significativo.
 
-El inventario es tipo RE2, aunque podria llegar a ser tipo RE4, pero podriamos centrarnos en un inventario como RE2 primero y ver como funciona. Ademas el juego no se va a pausar cuando abras el inventario y ademas te deberia de permitir poder ver algo del juego mientras estan con el inventario abierto.
+El inventario es tipo RE2, aunque podria llegar a ser tipo RE4, pero podriamos centrarnos en un inventario como RE2 primero y ver como funciona. Ademas el juego no se va a pausar cuando abras el inventario y ademas te deberia de permitir poder ver algo del juego mientras estan con el inventario abierto. Probablemente hagamos que  puedas aumentar el tamaño del inventario a medida que progresas.
+Deberia haber un stash y los items tambien deberian de poder dropearse.
 
 Mecanica extra de recarga de las armas de fuego similar a los sistemas de recarga de algunos extraction's como el tarkov por ejemplo. Tambien existirian cargadores para solventar este problema. same same.
 Un arma podria ser un revolver por ejemplo y eso tambien forzaria al jugador a recargar bala a bala, quiza se podria solventar esta mecanica simplemente con las armas adecuadas. pa pensar.
