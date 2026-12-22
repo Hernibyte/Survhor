@@ -53,7 +53,7 @@ void UEventChannelBlueprintLibrary::BroadcastEvent(const UObject* WorldContextOb
 {
 	if (UEventSubsystem* EvSys = UEventSubsystem::Get(WorldContextObject))
 	{
-		EvSys->Broadcast(Channel, Payload);
+		EvSys->Broadcast(Channel, WorldContextObject, Payload);
 	}
 }
 
@@ -61,7 +61,7 @@ void UEventChannelBlueprintLibrary::BroadcastEventWithoutEvent(const UObject* Wo
 {
 	if (UEventSubsystem* EvSys = UEventSubsystem::Get(WorldContextObject))
 	{
-		EvSys->Broadcast(Channel);
+		EvSys->Broadcast(Channel, WorldContextObject);
 	}
 }
 

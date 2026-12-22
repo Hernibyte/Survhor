@@ -46,25 +46,32 @@ public:
 	void Unsubscribe(FEventChannelHandle InHandle);
 	void UnsubscribeAll(UObject* InOwner);
 	
-	void Broadcast(FGameplayTag InChannel, const FInstancedStruct& InPayload);
+	void Broadcast(FGameplayTag InChannel, const UObject* Sender, const FInstancedStruct& InPayload);
 	
 	template<typename TEvent>
-	void BroadcastTyped(FGameplayTag InChannel, const TEvent& InPayload)
+	void BroadcastTyped(FGameplayTag InChannel, UObject* Sender, const TEvent& InPayload)
 	{
-		Broadcast(InChannel, FInstancedStruct::Make(InPayload));
+		Broadcast(InChannel, Sender, FInstancedStruct::Make(InPayload));
 	}
 	
 	template<typename T>
-	void BroadcastValue(FGameplayTag InChannel, const T& InValue)
+	void BroadcastValue(FGameplayTag InChannel, UObject* Sender, const T& InValue)
 	{
 		typename TEventValueTraits<T>::Payload Wrapper;
 		Wrapper.Value = InValue;
-		BroadcastTyped(InChannel, Wrapper);
+		BroadcastTyped(InChannel, Sender, Wrapper);
 	}
 	
-	void Broadcast(FGameplayTag InChannel) { Broadcast(InChannel, FInstancedStruct()); }
+	void Broadcast(FGameplayTag InChannel, const UObject* Sender) { Broadcast(InChannel, Sender, FInstancedStruct()); }
+	
+#if !UE_BUILD_SHIPPING
+	FString BuildDebugReport() const;
 	
 private:
+	struct FEmitterStats { int32 Count = 0; double LastTime = 0.0; };
+	TMap<FGameplayTag, TMap<FString, FEmitterStats>> EmitterHistory;
+#endif
+	
 	void Dispatch(const FGameplayTag& InChannel, const FInstancedStruct& InPayload);
 	
 	TMap<FGameplayTag, TArray<FEventChannelSubscription>> Subscriptions;

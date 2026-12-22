@@ -6,6 +6,63 @@
 
 DEFINE_LOG_CATEGORY(LogEventChannel);
 
+#if !UE_BUILD_SHIPPING
+
+static FString DescribeObject(const UObject* Object)
+{
+	if (!Object) return TEXT("(Sin identificar)");
+	if (const UActorComponent* Comp = Cast<UActorComponent>(Object))
+	{
+		const AActor* Owner = Comp->GetOwner();
+		return FString::Printf(TEXT("%s.%s"),
+			Owner ? *Owner->GetActorNameOrLabel() : TEXT("?"), *Comp->GetName());
+	}
+	if (const AActor* Actor = Cast<AActor>(Object)) return Actor->GetActorNameOrLabel();
+	return Object->GetName();
+}
+
+FString UEventSubsystem::BuildDebugReport() const
+{
+	TSet<FGameplayTag> Tags;
+	for (const auto& Pair : Subscriptions) Tags.Add(Pair.Key);
+	for (const auto& Pair : EmitterHistory) Tags.Add(Pair.Key);
+	
+	TArray<FGameplayTag> Sorted = Tags.Array();
+	Sorted.Sort([](const FGameplayTag& A, const FGameplayTag& B) { return A.ToString() < B.ToString(); });
+	
+	FString Out;
+	for (const FGameplayTag& Tag : Sorted)
+	{
+		Out += FString::Printf(TEXT("\n[%s]\n Subscriptores:\n"), *Tag.ToString());
+		
+		for (const FGameplayTag& Parent : Tag.GetGameplayTagParents())
+		{
+			if (const TArray<FEventChannelSubscription>* List = Subscriptions.Find(Parent))
+			{
+				for (const FEventChannelSubscription& Sub : *List)
+				{
+					if (Sub.IsStale()) continue;
+					Out += FString::Printf(TEXT("	%s (via %s)\n"),
+						*DescribeObject(Sub.Owner.Get()), *Parent.ToString());
+				}
+			}
+		}
+		
+		Out += TEXT(" Emisores:\n");
+		if (const auto* Emitters = EmitterHistory.Find(Tag))
+		{
+			for (const auto& Pair : *Emitters)
+			{
+				Out += FString::Printf(TEXT("	%s x%d (ultimo: %.2fs)\n"),
+					*Pair.Key, Pair.Value.Count, Pair.Value.LastTime);
+			}
+		}
+	}
+	return Out;
+}
+
+#endif
+
 UEventSubsystem* UEventSubsystem::Get(const UObject* WorldContext)
 {
 	if (!GEngine) return nullptr;
@@ -67,13 +124,21 @@ void UEventSubsystem::UnsubscribeAll(UObject* InOwner)
 	}
 }
 
-void UEventSubsystem::Broadcast(FGameplayTag InChannel, const FInstancedStruct& InPayload)
+void UEventSubsystem::Broadcast(FGameplayTag InChannel, const UObject* Sender, const FInstancedStruct& InPayload)
 {
 	if (!InChannel.IsValid())
 	{
 		UE_LOG(LogEventChannel, Warning, TEXT("Broadcast ignorado: canal invalido"));
 		return;
 	}
+	
+#if !UE_BUILD_SHIPPING
+	
+	FEmitterStats& Stats = EmitterHistory.FindOrAdd(InChannel).FindOrAdd(DescribeObject(Sender));
+	++Stats.Count;
+	Stats.LastTime = GetWorld()->GetTimeSeconds();
+	
+#endif
 	
 	PendingEvents.Add({InChannel, InPayload});
 	
