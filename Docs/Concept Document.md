@@ -28,7 +28,8 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - Horror psicologico
 - Recursos limitados
 - Enemigos dificiles
-- 
+- Inventario limitado
+- Manejo de armas limitado
 
 ---
 
@@ -36,14 +37,18 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 
 #### Edad aproximada y perfil
 
-- 18 - 35 años
+- 22 - 45 años
 - Fans de los survival horror clasicos
 - Jugadores que buscan buena atmosfera y tension
+- Jugadores que buscan un desafio
 
 #### Plataforma objetivo
 
-- PC Master Race
-- 
+- PC
+- Switch
+- Xbox
+- Steam Deck
+- Playstation
 
 ---
 
@@ -52,12 +57,19 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - Enfasis en exploracion, backtracking y puzzles ambientales
 - Historia contada a travez del entorno
 - Atmosfera construida en base al diseño del nivel y los enemigos
+- Enemigos inteligentes
+- Multiples historias / puntos de vista
+- 
 
 ---
 
 ### 5. Core Gameplay Loop
 
-- 
+- Explorar
+- Lootear
+- Esquivar / Pelear enemigos
+- Resolver puzzles
+- Combatir jefes de zona
 
 ---
 
@@ -69,11 +81,11 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 
 #### Epoca
 
-- si
+- 2077
 
 #### Premisa de la historia
 
-- muerte
+- Un hombre descubre que su compañero desaparecio y decide dirijirse a donde cree que podra encontrarlo
 
 ---
 
@@ -83,7 +95,8 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - El entorno cuenta la historia
 - Se recompensa la exploracion
 - Guiarse por las mecanicas del genero clasico pero dejando abierta la ventana a la innovacion y la experimentacion
-- 
+- Puzzles que abarquen grandes zonas de juego para ser resueltos
+- Combate que requiera una plan y una estrategia
 
 ---
 
@@ -94,6 +107,7 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - Puzzles de entorno y objetos
 - Documentos y objetos que amplian el lore
 - Diseño de niveles con sortcuts y backtracking
+- Enemigos con inteligencia
 
 ---
 
@@ -117,7 +131,7 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 
 #### Tamaño aproximado del juego
 
-- Horas:
+- Horas: 6-8
 - Cantidad de areas: 
 
 #### Referencias principales
@@ -126,9 +140,10 @@ Idea principal, genero, publico objetivo, referencias visuales y de jugabilidad.
 - Silent Hill
 - Dino Crisis
 - Drakenguard/Nier
-- 
+- Signalis
+- Silver Pines
 
 #### Notas sobre el alcance del juego
 
-- 
-
+- El juego debera incluir NG+ en el cual se extendera la historia desde el punto de vista de algun NPC introducido en la historia principal.
+- Incluir objetos desbloqueables post final del juego.
