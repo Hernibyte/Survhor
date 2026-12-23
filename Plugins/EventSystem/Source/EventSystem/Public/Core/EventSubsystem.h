@@ -64,7 +64,10 @@ public:
 	
 	void Broadcast(FGameplayTag InChannel, const UObject* Sender) { Broadcast(InChannel, Sender, FInstancedStruct()); }
 	
+private:
+	
 #if !UE_BUILD_SHIPPING
+public:
 	FString BuildDebugReport() const;
 	
 private:
